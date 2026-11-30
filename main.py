@@ -13,7 +13,7 @@ system starts over - while quietly admitting the system crashed first:
 the weekend ended the run. A sponsor can genuinely call a Monday
 "Reboot" in a campaign; dread-words and puns fail that test. It is
 also the one candidate that is both a fresh start and a status report
-from a machine: the day itself announcing it is starting over.
+issued by a machine: the day itself announcing it is starting over.
 """
 import os
 
